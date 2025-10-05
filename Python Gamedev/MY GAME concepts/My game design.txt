@@ -1,0 +1,5 @@
+1.Пример геймдизайна
+Game Title	Star Explorer — a space shooter game.
+Description	Maneuver your starship through an asteroid field, destroying asteroids as you progress.
+Controls	Tap on the ship to fire; drag the ship to move left and right.
+Sounds	Shooting sound and explosion sound when the ship collides with an asteroid.

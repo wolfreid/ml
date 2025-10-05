@@ -1,0 +1,35 @@
+import numpy 
+
+massive = numpy.array([[5,6,7],[5,6,7]])
+
+def aggregate(matrix):
+    for x in matrix:
+        for y in x: 
+            summa = summa +y
+    return summa
+             
+
+print(type(massive))
+
+
+""" 
+def counter(arg1):
+    res=arg1+1
+    print(res)
+
+var = 10
+
+counter(var)
+
+
+def counter(arg1):
+    res=arg1+1
+    return res
+
+print(counter(var))
+
+
+
+
+
+ """
